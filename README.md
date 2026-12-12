@@ -10,48 +10,48 @@ the result.
 
 <!-- stats:start -->
 
-Latest run: 2026-12-11T04:41:11Z, 38 channels.
+Latest run: 2026-12-12T04:28:23Z, 38 channels.
 
 | Channel | Subscribers | Views | Videos |
 |:---|---:|---:|---:|
-| [ebstv worldwide](https://www.youtube.com/channel/UCVcc_sbg3AcXLV9vVufJrGg) | 3,760,000 | 2,177,847,482 | 41,397 |
-| [Donkey Tube](https://www.youtube.com/channel/UCqGE-jrAMzhipIWivRsaI5A) | 3,340,000 | 683,786,199 | 2,249 |
-| [EBC](https://www.youtube.com/channel/UCOhrz3uRCOHmK6ueUstw7_Q) | 2,220,000 | 701,677,577 | 86,145 |
-| [Fana Television](https://www.youtube.com/channel/UCZtXd8pSeqURf5MT2fqE51g) | 2,000,000 | 582,286,809 | 69,218 |
-| [Ethio Forum ኢትዮ ፎረም](https://www.youtube.com/channel/UCXUFyN9Ys5tiIHgJFQKRJvA) | 1,540,000 | 794,511,480 | 4,147 |
-| [Andafta](https://www.youtube.com/channel/UCwMHDoJO6cHO6LN1BItFsPQ) | 1,200,000 | 389,569,371 | 10,306 |
-| [Feta Daily News](https://www.youtube.com/channel/UCgBnBckSLo6-uAiejtnEycQ) | 1,190,000 | 412,840,834 | 3,458 |
-| [OMN](https://www.youtube.com/channel/UCmAnzjcjIgtWuE6AnBCViTg) | 1,000,000 | 187,999,373 | 14,965 |
-| [ESATtv Ethiopia](https://www.youtube.com/channel/UCSYM-vgRrMYsZbG-Z7Kz0Pw) | 779,000 | 223,452,201 | 14,778 |
-| [Dawit Dreams](https://www.youtube.com/channel/UCb3euYUGSY7REtF8NDsMLsA) | 703,000 | 75,135,573 | 1,347 |
-| [ዓባይ ዜና - Abbay News](https://www.youtube.com/channel/UC6bam4pQbuUgXnmyEFlSpNA) | 702,000 | 63,008,675 | 3,207 |
-| [Fana Entertainment ](https://www.youtube.com/channel/UC4yEV6VBe0Emu8sMpyij0uQ) | 633,000 | 88,262,732 | 26,052 |
-| [EMS (Ethiopian Media Services)](https://www.youtube.com/channel/UCCJbY4YdJIUk7Lygrkg5IRA) | 614,000 | 205,286,685 | 5,192 |
-| [Roha ](https://www.youtube.com/channel/UCDXU7RuIQc0xRKJyP0ZTZaQ) | 455,000 | 143,228,571 | 4,225 |
-| [Reyot](https://www.youtube.com/channel/UCPVr1rrKl8pXVFi-rrqzS1g) | 443,000 | 106,645,262 | 2,959 |
-| [Ethio News - ኢትዮ ኒውስ](https://www.youtube.com/channel/UCelbYFUaQW3eb9sg3004ZGw) | 422,000 | 109,915,716 | 3,008 |
-| [Tigrai Media House](https://www.youtube.com/channel/UCBvvcSYeDriczyImdI1qZWw) | 390,000 | 164,112,290 | 6,888 |
-| [EthioTube](https://www.youtube.com/channel/UCCk2vUhB0SyQhA6JXyjXHEg) | 346,000 | 51,697,118 | 1,976 |
-| [MERI PODCAST](https://www.youtube.com/channel/UCzKNuQ80qNSpt2x-7dsazJg) | 265,000 | 22,584,652 | 213 |
-| [Dejaf TV](https://www.youtube.com/channel/UCdQ-5b2xJiCWgxinWo4NX7w) | 221,000 | 17,361,228 | 137 |
-| [DW Amharic](https://www.youtube.com/channel/UC3-RNH75BEZslJLEoIAxa2A) | 212,000 | 13,881,295 | 1,477 |
-| [VOA Amharic](https://www.youtube.com/channel/UC5OePohJjdkd0Uwm3r1cThA) | 212,000 | 17,784,708 | 8,177 |
-| [Ethio Focus _ኢትዮ ፎከስ](https://www.youtube.com/channel/UC_m5g0TeOmYTPb535BLWd9Q) | 188,000 | 46,081,150 | 1,317 |
-| [GEBEYANU](https://www.youtube.com/channel/UCb9fEB6StrknyRiSSzQ7H0A) | 172,000 | 16,839,863 | 934 |
-| [Addis Compass Media / ACM / አዲስ  ኮምፓስ  ሚዲያ](https://www.youtube.com/channel/UCwUJ_Zli745ZoImP4IljpYg) | 146,000 | 13,314,491 | 527 |
+| [ebstv worldwide](https://www.youtube.com/channel/UCVcc_sbg3AcXLV9vVufJrGg) | 3,760,000 | 2,178,127,445 | 41,408 |
+| [Donkey Tube](https://www.youtube.com/channel/UCqGE-jrAMzhipIWivRsaI5A) | 3,340,000 | 683,812,644 | 2,249 |
+| [EBC](https://www.youtube.com/channel/UCOhrz3uRCOHmK6ueUstw7_Q) | 2,220,000 | 701,822,712 | 86,169 |
+| [Fana Television](https://www.youtube.com/channel/UCZtXd8pSeqURf5MT2fqE51g) | 2,000,000 | 582,355,417 | 69,250 |
+| [Ethio Forum ኢትዮ ፎረም](https://www.youtube.com/channel/UCXUFyN9Ys5tiIHgJFQKRJvA) | 1,540,000 | 795,084,444 | 4,150 |
+| [Andafta](https://www.youtube.com/channel/UCwMHDoJO6cHO6LN1BItFsPQ) | 1,200,000 | 389,586,711 | 10,310 |
+| [Feta Daily News](https://www.youtube.com/channel/UCgBnBckSLo6-uAiejtnEycQ) | 1,190,000 | 413,031,815 | 3,460 |
+| [OMN](https://www.youtube.com/channel/UCmAnzjcjIgtWuE6AnBCViTg) | 1,000,000 | 188,008,024 | 14,967 |
+| [ESATtv Ethiopia](https://www.youtube.com/channel/UCSYM-vgRrMYsZbG-Z7Kz0Pw) | 779,000 | 223,453,830 | 14,783 |
+| [Dawit Dreams](https://www.youtube.com/channel/UCb3euYUGSY7REtF8NDsMLsA) | 703,000 | 75,153,535 | 1,347 |
+| [ዓባይ ዜና - Abbay News](https://www.youtube.com/channel/UC6bam4pQbuUgXnmyEFlSpNA) | 702,000 | 63,052,343 | 3,209 |
+| [Fana Entertainment ](https://www.youtube.com/channel/UC4yEV6VBe0Emu8sMpyij0uQ) | 633,000 | 88,272,086 | 26,052 |
+| [EMS (Ethiopian Media Services)](https://www.youtube.com/channel/UCCJbY4YdJIUk7Lygrkg5IRA) | 614,000 | 205,325,211 | 5,196 |
+| [Roha ](https://www.youtube.com/channel/UCDXU7RuIQc0xRKJyP0ZTZaQ) | 455,000 | 143,263,387 | 4,228 |
+| [Reyot](https://www.youtube.com/channel/UCPVr1rrKl8pXVFi-rrqzS1g) | 443,000 | 106,652,377 | 2,959 |
+| [Ethio News - ኢትዮ ኒውስ](https://www.youtube.com/channel/UCelbYFUaQW3eb9sg3004ZGw) | 423,000 | 109,926,941 | 3,009 |
+| [Tigrai Media House](https://www.youtube.com/channel/UCBvvcSYeDriczyImdI1qZWw) | 390,000 | 164,112,956 | 6,888 |
+| [EthioTube](https://www.youtube.com/channel/UCCk2vUhB0SyQhA6JXyjXHEg) | 346,000 | 51,698,891 | 1,976 |
+| [MERI PODCAST](https://www.youtube.com/channel/UCzKNuQ80qNSpt2x-7dsazJg) | 265,000 | 22,594,034 | 213 |
+| [Dejaf TV](https://www.youtube.com/channel/UCdQ-5b2xJiCWgxinWo4NX7w) | 221,000 | 17,364,284 | 137 |
+| [DW Amharic](https://www.youtube.com/channel/UC3-RNH75BEZslJLEoIAxa2A) | 212,000 | 13,869,253 | 1,477 |
+| [VOA Amharic](https://www.youtube.com/channel/UC5OePohJjdkd0Uwm3r1cThA) | 212,000 | 17,785,853 | 8,177 |
+| [Ethio Focus _ኢትዮ ፎከስ](https://www.youtube.com/channel/UC_m5g0TeOmYTPb535BLWd9Q) | 188,000 | 46,089,565 | 1,319 |
+| [GEBEYANU](https://www.youtube.com/channel/UCb9fEB6StrknyRiSSzQ7H0A) | 172,000 | 16,840,184 | 934 |
+| [Addis Compass Media / ACM / አዲስ  ኮምፓስ  ሚዲያ](https://www.youtube.com/channel/UCwUJ_Zli745ZoImP4IljpYg) | 146,000 | 13,334,198 | 529 |
 | [Zara Media Network - ዛራ](https://www.youtube.com/channel/UCJ61rOk0c0b0COn0qOOo1aQ) | 140,000 | 839,481 | 0 |
-| [Ethio Selam_ኢትዮ ሰላም](https://www.youtube.com/channel/UCoVL5YOr2KdnYNspQf3s5uw) | 126,000 | 15,173,161 | 1,408 |
-| [Adebabay Media](https://www.youtube.com/channel/UC-kDmfnktrzc_SGpS9ulrXw) | 114,000 | 15,728,980 | 1,210 |
-| [Mengizem Media ምንጊዜም ሚዲያ](https://www.youtube.com/channel/UCZvMKrP8XmP9GAHMloucOaA) | 104,000 | 14,428,944 | 4,068 |
-| [Horizon Free Media    ሆራይዝን ነፃ ሚዲያ](https://www.youtube.com/channel/UCNgwbT7BCcppLG3zDm9f5UA) | 103,000 | 12,912,751 | 575 |
-| [TELES NEWS -ጠለስ ኒውስ](https://www.youtube.com/channel/UCR9FW-7YPXYQE4U6UkuXM4A) | 95,700 | 17,881,476 | 698 |
-| [Wazema Radio](https://www.youtube.com/channel/UCQwdCM4dBMgxPh0UZa8PIow) | 73,500 | 4,454,534 | 1,399 |
-| [Alpha Media አልፋ ሚዲያ](https://www.youtube.com/channel/UCUyDe7EvbwwDRjyjUFU5Zhw) | 56,900 | 9,714,021 | 1,719 |
-| [Terara Network](https://www.youtube.com/channel/UC_f89AbX5NPU77YaoaSKRSg) | 53,700 | 3,839,956 | 285 |
-| [Gugut Podcast](https://www.youtube.com/channel/UCkOxp2i-ltA9jj0uSamcFWQ) | 53,000 | 5,879,110 | 280 |
-| [Mager Media - ማገር ](https://www.youtube.com/channel/UCilWrw2C8_VkFZ2tE5eKpdQ) | 37,100 | 2,569,888 | 450 |
-| [Arat Kilo Media አራት ኪሎ ሚዲያ ](https://www.youtube.com/channel/UCK71ZGx5VYTWw2XQ0F_O0nQ) | 21,100 | 947,229 | 90 |
-| [Finote Godana](https://www.youtube.com/channel/UCsNubCFfRG-jcQcWF9owGTw) | 9,060 | 186,427 | 29 |
+| [Ethio Selam_ኢትዮ ሰላም](https://www.youtube.com/channel/UCoVL5YOr2KdnYNspQf3s5uw) | 126,000 | 15,198,497 | 1,410 |
+| [Adebabay Media](https://www.youtube.com/channel/UC-kDmfnktrzc_SGpS9ulrXw) | 114,000 | 15,731,885 | 1,211 |
+| [Mengizem Media ምንጊዜም ሚዲያ](https://www.youtube.com/channel/UCZvMKrP8XmP9GAHMloucOaA) | 104,000 | 14,433,264 | 4,070 |
+| [Horizon Free Media    ሆራይዝን ነፃ ሚዲያ](https://www.youtube.com/channel/UCNgwbT7BCcppLG3zDm9f5UA) | 103,000 | 12,919,037 | 575 |
+| [TELES NEWS -ጠለስ ኒውስ](https://www.youtube.com/channel/UCR9FW-7YPXYQE4U6UkuXM4A) | 95,700 | 17,890,720 | 700 |
+| [Wazema Radio](https://www.youtube.com/channel/UCQwdCM4dBMgxPh0UZa8PIow) | 73,500 | 4,468,634 | 1,400 |
+| [Alpha Media አልፋ ሚዲያ](https://www.youtube.com/channel/UCUyDe7EvbwwDRjyjUFU5Zhw) | 56,900 | 9,714,049 | 1,719 |
+| [Terara Network](https://www.youtube.com/channel/UC_f89AbX5NPU77YaoaSKRSg) | 53,700 | 3,839,961 | 285 |
+| [Gugut Podcast](https://www.youtube.com/channel/UCkOxp2i-ltA9jj0uSamcFWQ) | 53,000 | 5,883,377 | 280 |
+| [Mager Media - ማገር ](https://www.youtube.com/channel/UCilWrw2C8_VkFZ2tE5eKpdQ) | 37,100 | 2,569,927 | 450 |
+| [Arat Kilo Media አራት ኪሎ ሚዲያ ](https://www.youtube.com/channel/UCK71ZGx5VYTWw2XQ0F_O0nQ) | 21,100 | 947,245 | 90 |
+| [Finote Godana](https://www.youtube.com/channel/UCsNubCFfRG-jcQcWF9owGTw) | 9,060 | 186,433 | 29 |
 
 <!-- stats:end -->
 
